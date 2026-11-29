@@ -27,6 +27,23 @@ for developers.
 
 Inspired by Steve Ronuken's [Fuzzworks version](https://www.fuzzwork.co.uk/scopes/).
 
+<!-- requirements:generated:start -->
+
+## Requirements<a name="requirements"></a>
+
+> [!NOTE]
+>
+> All requirements except Python are installed or updated automatically if needed.
+>
+> If the required Alliance Auth version is higher than your installed version, update Alliance Auth manually first to prevent issues.
+
+| Requirement                                             | Version constraint |
+| ------------------------------------------------------- | ------------------ |
+| Python                                                  | `>=3.11,<3.15`     |
+| [Alliance Auth](https://pypi.org/project/allianceauth/) | `>=5`              |
+
+<!-- requirements:generated:end -->
+
 ## Translation Status
 
 [![Translation status](https://weblate.ppfeufer.de/widget/alliance-auth-apps/aa-esi-oauth2-scopes/matrix-auto.svg)](https://weblate.ppfeufer.de/engage/alliance-auth-apps/)
