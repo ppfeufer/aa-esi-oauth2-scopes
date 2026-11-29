@@ -44,6 +44,20 @@ Inspired by Steve Ronuken's [Fuzzworks version](https://www.fuzzwork.co.uk/scope
 
 <!-- requirements:generated:end -->
 
+<!-- changelog:generated:start -->
+
+## Changelog<a name="changelog"></a>
+
+### [0.0.4](https://github.com/ppfeufer/aa-esi-oauth2-scopes/compare/v0.0.3...v0.0.4) - 2026-11-03
+
+#### Changed
+
+- Translations updated
+
+See the [full changelog](https://github.com/ppfeufer/aa-esi-oauth2-scopes/blob/master/CHANGELOG.md).
+
+<!-- changelog:generated:end -->
+
 ## Translation Status
 
 [![Translation status](https://weblate.ppfeufer.de/widget/alliance-auth-apps/aa-esi-oauth2-scopes/matrix-auto.svg)](https://weblate.ppfeufer.de/engage/alliance-auth-apps/)
