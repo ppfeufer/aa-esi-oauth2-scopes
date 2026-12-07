@@ -49,6 +49,16 @@ Section Order:
 
 <!-- Your changes go here -->
 
+## [0.1.0] - 2026-12-07
+
+### Changed
+
+- Translations updated
+
+### Removed
+
+- Support for Python 3.11
+
 ## [0.0.4] - 2026-11-03
 
 ### Changed
@@ -83,4 +93,5 @@ Section Order:
 [0.0.2]: https://github.com/ppfeufer/aa-esi-oauth2-scopes/compare/v0.0.1...v0.0.2 "v0.0.2"
 [0.0.3]: https://github.com/ppfeufer/aa-esi-oauth2-scopes/compare/v0.0.2...v0.0.3 "v0.0.3"
 [0.0.4]: https://github.com/ppfeufer/aa-esi-oauth2-scopes/compare/v0.0.3...v0.0.4 "v0.0.4"
-[in development]: https://github.com/ppfeufer/aa-esi-oauth2-scopes/compare/v0.0.4...HEAD "In Development"
+[0.1.0]: https://github.com/ppfeufer/aa-esi-oauth2-scopes/compare/v0.0.4...v0.1.0 "v0.1.0"
+[in development]: https://github.com/ppfeufer/aa-esi-oauth2-scopes/compare/v0.1.0...HEAD "In Development"
