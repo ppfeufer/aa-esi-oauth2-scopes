@@ -39,7 +39,7 @@ Inspired by Steve Ronuken's [Fuzzworks version](https://www.fuzzwork.co.uk/scope
 
 | Requirement                                             | Version constraint |
 | ------------------------------------------------------- | ------------------ |
-| Python                                                  | `>=3.11,<3.15`     |
+| Python                                                  | `>=3.12,<3.15`     |
 | [Alliance Auth](https://pypi.org/project/allianceauth/) | `>=5`              |
 
 <!-- requirements:generated:end -->
@@ -48,11 +48,15 @@ Inspired by Steve Ronuken's [Fuzzworks version](https://www.fuzzwork.co.uk/scope
 
 ## Changelog<a name="changelog"></a>
 
-### [0.0.4](https://github.com/ppfeufer/aa-esi-oauth2-scopes/compare/v0.0.3...v0.0.4) - 2026-11-03
+### [0.1.0](https://github.com/ppfeufer/aa-esi-oauth2-scopes/compare/v0.0.4...v0.1.0) - 2026-12-07
 
 #### Changed
 
 - Translations updated
+
+#### Removed
+
+- Support for Python 3.11
 
 See the [full changelog](https://github.com/ppfeufer/aa-esi-oauth2-scopes/blob/master/CHANGELOG.md).
 
