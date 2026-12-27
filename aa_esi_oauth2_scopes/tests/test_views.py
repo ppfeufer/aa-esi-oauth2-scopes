@@ -2,6 +2,9 @@
 Unit tests for the views in the aa_esi_oauth2_scopes app.
 """
 
+# Standard Library
+from http import HTTPStatus
+
 # Django
 from django.contrib.auth.models import User
 from django.test import RequestFactory
@@ -24,9 +27,9 @@ class IndexViewTests(BaseTestCase):
         :return:
         """
 
-        response = self.client.get(reverse("aa_esi_oauth2_scopes:index"))
+        response = self.client.get(path=reverse(viewname="aa_esi_oauth2_scopes:index"))
 
-        self.assertEqual(response.status_code, 302)
+        self.assertEqual(first=response.status_code, second=HTTPStatus.FOUND)
 
     def test_authenticated_user_gets_index_and_template_rendered(self):
         """
@@ -36,16 +39,19 @@ class IndexViewTests(BaseTestCase):
         """
 
         # Call the view directly with a RequestFactory request and an authenticated user
-        user = User.objects.create_user(username="view_user", password="password")
+        user = User.objects.create_user(
+            username="view_user",
+            password="password",
+        )
 
         factory = RequestFactory()
-        request = factory.get(reverse("aa_esi_oauth2_scopes:index"))
+        request = factory.get(path=reverse(viewname="aa_esi_oauth2_scopes:index"))
         request.user = user
-        response = views.index(request)
+        response = views.index(request=request)
 
-        self.assertEqual(response.status_code, 200)
+        self.assertEqual(first=response.status_code, second=HTTPStatus.OK)
         # Ensure the rendered content contains a heading from the template
-        self.assertIn(b"ESI OAuth2 Scopes", response.content)
+        self.assertIn(member=b"ESI OAuth2 Scopes", container=response.content)
 
     def test_response_context_is_available_for_authenticated_user(self):
         """
@@ -54,13 +60,16 @@ class IndexViewTests(BaseTestCase):
         :return:
         """
 
-        user = User.objects.create_user(username="ctx_user", password="password")
+        user = User.objects.create_user(
+            username="ctx_user",
+            password="password",
+        )
 
         # Use RequestFactory so we can attach the user directly to the request
         factory = RequestFactory()
-        request = factory.get(reverse("aa_esi_oauth2_scopes:index"))
+        request = factory.get(path=reverse(viewname="aa_esi_oauth2_scopes:index"))
         request.user = user
-        response = views.index(request)
+        response = views.index(request=request)
 
         # When rendering directly we get an HttpResponse with content instead of a test client's context
-        self.assertTrue(hasattr(response, "content"))
+        self.assertTrue(expr=hasattr(response, "content"))

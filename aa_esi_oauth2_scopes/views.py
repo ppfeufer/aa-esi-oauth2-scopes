@@ -18,4 +18,7 @@ def index(request: WSGIRequest) -> HttpResponse:
     :return:
     """
 
-    return render(request, "aa_esi_oauth2_scopes/index.html")
+    return render(
+        request=request,
+        template_name="aa_esi_oauth2_scopes/index.html",
+    )

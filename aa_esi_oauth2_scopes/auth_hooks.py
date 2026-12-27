@@ -23,9 +23,9 @@ class AAESIOAuth2ScopesMenuItem(MenuItemHook):
 
         MenuItemHook.__init__(
             self,
-            _("ESI OAuth2 Scopes"),
-            "fas fa-cube fa-fw",
-            "aa_esi_oauth2_scopes:index",
+            text=_("ESI OAuth2 Scopes"),
+            classes="fas fa-cube fa-fw",
+            url_name="aa_esi_oauth2_scopes:index",
             navactive=["aa_esi_oauth2_scopes:"],
         )
 
@@ -37,7 +37,7 @@ class AAESIOAuth2ScopesMenuItem(MenuItemHook):
         :return:
         """
 
-        return MenuItemHook.render(self, request)
+        return MenuItemHook.render(self, request=request)
 
 
 @hooks.register("menu_item_hook")
@@ -59,4 +59,8 @@ def register_urls():
     :return:
     """
 
-    return UrlHook(urls, "aa_esi_oauth2_scopes", r"^esi-oauth2-scopes/")
+    return UrlHook(
+        urls=urls,
+        namespace="aa_esi_oauth2_scopes",
+        base_url=r"^esi-oauth2-scopes/",
+    )
