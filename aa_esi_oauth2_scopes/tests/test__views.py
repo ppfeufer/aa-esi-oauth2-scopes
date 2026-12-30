@@ -15,7 +15,7 @@ from allianceauth.utils.testing import NoSocketsTestCase
 
 # AA ESI OAuth2 Scopes
 from aa_esi_oauth2_scopes import views
-from aa_esi_oauth2_scopes.tests import random_id
+from aa_esi_oauth2_scopes.tests.fixtures.randomise import random_id
 
 
 class TestIndex(NoSocketsTestCase):
