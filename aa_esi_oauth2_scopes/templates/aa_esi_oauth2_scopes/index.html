@@ -1,6 +1,6 @@
 {% extends "aa_esi_oauth2_scopes/base.html" %}
 
-{% load i18n sri %}
+{% load i18n %}
 
 {% block details %}
     <div class="row">
@@ -92,5 +92,5 @@
         };
     </script>
 
-    {% sri_static 'aa_esi_oauth2_scopes/js/esi-scopes.min.js' %}
+    {% include "aa_esi_oauth2_scopes/bundles/esi-scopes-js.html" %}
 {% endblock extra_javascript %}

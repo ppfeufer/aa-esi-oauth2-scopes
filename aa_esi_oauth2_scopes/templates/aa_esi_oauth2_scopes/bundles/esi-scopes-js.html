@@ -1,0 +1,5 @@
+{% load aa_sri static %}
+
+{% with esi_scopes_js="aa_esi_oauth2_scopes/js/esi-scopes.min.js" %}
+    <script src="{% static esi_scopes_js %}"{% aa_sri esi_scopes_js %}></script>
+{% endwith %}
